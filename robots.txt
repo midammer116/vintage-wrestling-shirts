@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vintage-wrestling-shirts.onrender.com/sitemap.xml
